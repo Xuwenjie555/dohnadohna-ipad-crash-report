@@ -1,0 +1,28 @@
+============================================================
+AliceHub Crash Report
+============================================================
+Timestamp   : 2026-12-23 13:02:25
+Engine      : xsystem4 cd06e878
+Platform    : Host (arm64-v8a / aarch64)
+PID         : 7988
+Crash Type  : FATAL ERROR
+Message     : *ERROR*(ThirdParty/NekoAliceSys4/system4/src/asset_manager.c:afa_init:2189): Failed to open AFA file: Error opening archive
+
+[Game Context]
+  ain_file  : dohnadohna.ain
+  game_dir  : /var/mobile/Containers/Data/Application/4161B22D-F7EF-41DB-B967-9327E722AEF1/Documents/Games/多娜多娜 一起干坏事吧
+  save_dir  : /var/mobile/Containers/Data/Application/4161B22D-F7EF-41DB-B967-9327E722AEF1/Library/Application Support/EngineSaves/alice_sys4/8775574fbe9ec196dfd1a18e6385f0b0cb4968d7b4857c8afc1f6726a2ad7b03
+  viewport  : 1280x720
+
+[AIN VM State & Call Stack]
+  instr_ptr      : 0x00000000 (opcode=0x0062 EOF)
+  stack_ptr      : 0
+  call_stack_ptr : 0
+  last_hll_call  : (none).(none)
+  call_stack     :
+
+[Recent Engine Warnings (2 total)]
+  - *WARNING*(ThirdParty/NekoAliceSys4/system4/subprojects/libsys4/src/ain.c:read_functions:939): Junk at start of function name at offset 11652357
+  - *WARNING*(ThirdParty/NekoAliceSys4/system4/subprojects/libsys4/src/afa.c:afa_open_conv:563): mmap failed: Cannot allocate memory
+============================================================
+
